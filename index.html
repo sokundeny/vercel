@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hosting Website</title>
+  <style>
+    /* Reset & base */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+    body { line-height: 1.6; color: #333; }
+
+    /* Header */
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { font-size: 1.8rem; }
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    header nav a:hover { color: #38bdf8; }
+
+    /* Hero */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+      padding: 0 20px;
+    }
+    .hero h2 { font-size: 3rem; margin-bottom: 20px; }
+    .hero p { font-size: 1.2rem; margin-bottom: 30px; max-width: 600px; }
+    .hero a {
+      background: #38bdf8;
+      color: #fff;
+      padding: 15px 30px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .hero a:hover { background: #0ea5e9; }
+
+    /* Sections */
+    section { padding: 80px 50px; text-align: center; }
+    section h2 { font-size: 2.5rem; margin-bottom: 40px; color: #0f172a; }
+
+    /* Features */
+    .features { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+    .feature { background: #f1f5f9; padding: 30px; border-radius: 10px; width: 250px; transition: transform 0.3s; }
+    .feature:hover { transform: translateY(-10px); }
+    .feature h3 { margin-bottom: 15px; color: #0f172a; }
+    .feature p { color: #475569; }
+
+    /* Plans */
+    .plans { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+    .plan {
+      background: #0f172a;
+      color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      width: 250px;
+      transition: transform 0.3s, background 0.3s;
+    }
+    .plan:hover { transform: translateY(-10px); background: #1e293b; }
+    .plan h3 { margin-bottom: 15px; }
+    .plan p { font-size: 1.5rem; margin-bottom: 20px; }
+    .plan ul { list-style: none; margin-bottom: 20px; }
+    .plan ul li { margin-bottom: 10px; }
+    .plan a {
+      background: #38bdf8;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .plan a:hover { background: #0ea5e9; }
+
+    /* Testimonials */
+    .testimonials { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+    .testimonial {
+      background: #f1f5f9;
+      padding: 30px;
+      border-radius: 10px;
+      width: 300px;
+    }
+    .testimonial p { font-style: italic; margin-bottom: 15px; }
+    .testimonial h4 { font-weight: bold; }
+
+    /* Contact */
+    .contact form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .contact input, .contact textarea {
+      padding: 15px;
+      border-radius: 5px;
+      border: 1px solid #cbd5e1;
+      font-size: 1rem;
+      width: 100%;
+    }
+    .contact button {
+      padding: 15px;
+      border: none;
+      border-radius: 5px;
+      background: #38bdf8;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .contact button:hover { background: #0ea5e9; }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #fff;
+      padding: 30px 50px;
+      text-align: center;
+    }
+
+    @media(max-width: 768px) {
+      .features, .plans, .testimonials { flex-direction: column; align-items: center; }
+      header { flex-direction: column; gap: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>HostPro</h1>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#plans">Plans</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h2>Fast, Secure, Reliable Hosting</h2>
+    <p>Get your website online with blazing speed and top-notch security. Join thousands of satisfied customers today!</p>
+    <a href="#plans">Get Started</a>
+  </div>
+
+  <!-- Features -->
+  <section id="features">
+    <h2>Our Features</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>Fast Performance</h3>
+        <p>Optimized servers for blazing fast website loading times.</p>
+      </div>
+      <div class="feature">
+        <h3>Secure Hosting</h3>
+        <p>Free SSL, DDoS protection, and daily backups to keep your site safe.</p>
+      </div>
+      <div class="feature">
+        <h3>24/7 Support</h3>
+        <p>Expert support available anytime to help with your hosting needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plans -->
+  <section id="plans">
+    <h2>Our Hosting Plans</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>Basic</h3>
+        <p>$5/mo</p>
+        <ul>
+          <li>1 Website</li>
+          <li>10 GB Storage</li>
+          <li>Free SSL</li>
+        </ul>
+        <a href="#">Choose Plan</a>
+      </div>
+      <div class="plan">
+        <h3>Pro</h3>
+        <p>$12/mo</p>
+        <ul>
+          <li>5 Websites</li>
+          <li>50 GB Storage</li>
+          <li>Free SSL & CDN</li>
+        </ul>
+        <a href="#">Choose Plan</a>
+      </div>
+      <div class="plan">
+        <h3>Enterprise</h3>
+        <p>$25/mo</p>
+        <ul>
+          <li>Unlimited Websites</li>
+          <li>200 GB Storage</li>
+          <li>Priority Support</li>
+        </ul>
+        <a href="#">Choose Plan</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonials">
+      <div class="testimonial">
+        <p>"Best hosting ever! My website loads super fast."</p>
+        <h4>Alice</h4>
+      </div>
+      <div class="testimonial">
+        <p>"Reliable and affordable hosting with amazing support."</p>
+        <h4>Bob</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 HostPro. All rights reserved.
+  </footer>
+
+</body>
+</html>
